@@ -124,9 +124,10 @@ export function WelcomeScreen() {
             </span>
           </p>
           <p className="pl-6">
-            <strong>Privacy Notice:</strong> This prototype uses fictional scenarios and
-            browser-based voice features. Do not enter real personal or patient data;
-            transcripts are not permanently saved and are cleared when the session ends.
+            <strong>Privacy Notice:</strong> Margaret and the scenario are fictional. Text
+            messages may be sent to Groq when AI mode is active. Session state is held
+            temporarily in this browser and backend memory, not in a persistent transcript
+            database. Do not enter real or identifiable student, resident, or health data.
           </p>
         </div>
       </motion.div>
